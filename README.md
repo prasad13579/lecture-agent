@@ -9,8 +9,12 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2011-2563eb)
 ![Python](https://img.shields.io/badge/Built%20with-Python-3776AB)
 ![Inference](https://img.shields.io/badge/Inference-Local%20%2B%20Cloud-0d9488)
-![Access](https://img.shields.io/badge/Goal-Free%20student%20access-15803d)
-![Status](https://img.shields.io/badge/Status-Controlled%20pilot-64748b)
+![Access](https://img.shields.io/badge/Access-Free%20%26%20account--free-15803d)
+![Version](https://img.shields.io/badge/Version-v0.1.4%20R8-64748b)
+
+[![Download for Windows 11 x64](https://img.shields.io/badge/Download-Windows%2011%20x64-2563eb?style=for-the-badge)](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/LectureAgent-0.1.4-R8-Windows11-x64-Setup.exe)
+
+[Installation and API key setup](docs/INSTALLATION.md)
 
 [Product demo](#product-demo) · [Brain](#brain--the-orchestration-engine) · [Architecture](#system-architecture) · [Engineering evidence](#engineering-evidence) · [Availability](#availability)
 
@@ -20,13 +24,13 @@ Lecture Agent is a Windows desktop application built to help students turn lectu
 
 Unlike a single-prompt summarizer, Lecture Agent combines system audio capture, recoverable transcription, a task-aware model orchestrator named **Brain**, multiple note-generation stages and a local study environment.
 
-The aim is to make AI-assisted learning accessible without a mandatory application subscription. Local transcription and bring-your-own-key cloud integrations are part of that design; third-party quotas, fees and eligibility remain separate.
+Lecture Agent is free to use and requires no Lecture Agent account. The Windows installer includes offline Phonon-2 transcription. AI-generated notes and study chat use your own provider credentials. Provider quotas, fees and eligibility apply separately.
 
 ## Product demo
 
 ![Detailed learning notes in Lecture Agent](assets/learn-notes.webp)
 
-*Actual desktop application screenshot, cropped to exclude an external slide. Screenshots show a test/pilot build; the older trial label does not establish the final public access policy.*
+*Actual desktop application screenshot, cropped to exclude an external slide. Screenshots were captured during an earlier pilot. Any visible trial label belongs to that build. R8 has no registration, login, or trial.*
 
 | Learn and revise | Study in your preferred language |
 | --- | --- |
@@ -82,7 +86,7 @@ Brain's core transcription and note-generation routing was exercised offline aga
 ```mermaid
 flowchart TD
     UI["Windows desktop UI"] --> B["Lecture backend worker"]
-    UI --> Auth["Student access service"]
+    UI --> Keys["Windows Credential Manager for provider keys"]
     B --> Audio["System audio and segment writer"]
     Audio --> Brain["Brain task router"]
     Brain --> ASR["Local Phonon or cloud ASR"]
@@ -134,7 +138,7 @@ These measurements are fixture-specific, not guarantees or head-to-head comparis
 
 ## Designed for affordability
 
-A local ASR route avoids cloud transcription requests when it succeeds. Reusable checkpoints limit repeated inference; visual filtering reduces image candidates; provider routing avoids mandatory reliance on a separately subscribed model gateway. The app is intended to be free to use, but cloud AI providers may impose quotas, require keys or charge for eligible paid routes. **The present implementation does not guarantee zero-cost cloud inference.**
+A local ASR route avoids cloud transcription requests when it succeeds. Reusable checkpoints limit repeated inference; visual filtering reduces image candidates; provider routing avoids mandatory reliance on a separately subscribed model gateway. The app is free to use. Cloud AI providers may impose quotas, require keys or charge for eligible paid routes. **The present implementation does not guarantee zero-cost cloud inference.**
 
 [Cost design and comparisons](docs/COST_EFFICIENCY.md) · [Competitive landscape](docs/COMPETITIVE_LANDSCAPE.md)
 
@@ -147,7 +151,7 @@ A local ASR route avoids cloud transcription requests when it succeeds. Reusable
 | Speech recognition | Phonon-2 CPU runtime, Groq Whisper, Deepgram |
 | Text inference | Google Gemini, Cloudflare Workers AI, Groq |
 | PDF and rendering | PDFium (pypdfium2), ReportLab, Pillow, HarfBuzz |
-| Access and trust | Supabase-backed access service, Windows Credential Manager, Ed25519 registry authentication |
+| Credentials and trust | Windows Credential Manager, Ed25519 registry authentication |
 | Distribution | PyInstaller, Inno Setup |
 
 ## Engineering documentation
@@ -164,13 +168,15 @@ A local ASR route avoids cloud transcription requests when it succeeds. Reusable
 | [Engineering decisions](docs/ENGINEERING_DECISIONS.md) | Trade-offs, rejected approaches and reader engineering |
 | [Security and privacy](docs/SECURITY_AND_PRIVACY.md) | Data boundaries and credential handling |
 | [Competitive landscape](docs/COMPETITIVE_LANDSCAPE.md) | Existing routers, frameworks and learning products |
-| [Cost efficiency](docs/COST_EFFICIENCY.md) | Free-access goal, provider costs and cost controls |
+| [Cost efficiency](docs/COST_EFFICIENCY.md) | Free application access, provider costs and cost controls |
 
 ## Availability
 
-**Platform:** Windows 11 x64. The application is in controlled testing and has been used by its maker on a second Windows laptop. The public download is not being advertised as ready yet. Access, provider credentials, model provisioning and installer distribution details will be provided for a public release.
+**Platform:** Windows 11 x64. Version 0.1.4 R8 passed a fresh install under a standard Windows user and an in-place upgrade on a second laptop. The v0.1.4 download link becomes available when the release is published and the showcase is accessible to the reader.
 
-This public repository is a product and engineering showcase, not an open-source distribution of the desktop application. No installer or application source code is included here.
+**Unsigned installer:** Windows may report an unknown publisher, and managed devices may block installation. Verify the [release checksum](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/SHA256.txt) and follow your device administrator?s policy.
+
+This repository contains product and engineering documentation. The desktop application source is private. See [Third-party notices](docs/THIRD_PARTY_NOTICES.md).
 
 ## Feedback
 

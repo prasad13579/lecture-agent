@@ -25,7 +25,7 @@ RouteLLM's reported cost/quality benchmarks and the other projects' published re
 
 | Product | Publicly documented scope | Published access model |
 |---|---|---|
-| **Lecture Agent** | System audio, hybrid ASR, detailed reconstruction, revision, local study reader and AI questions | Free application access is the intended policy; current pilot builds may show trial/access gates; provider costs separate |
+| **Lecture Agent** | System audio, hybrid ASR, detailed reconstruction, revision, local study reader and AI questions | R8 is free to use without a Lecture Agent account or trial; provider costs are separate |
 | [Otter](https://otter.ai/pricing) | Meeting/recording transcription, summaries and AI chat | Free Basic plan lists 300 monthly transcription minutes; paid plans offer higher limits |
 | [Coconote](https://coconote.app/) | Lecture/document notes, study materials, quizzes, flashcards and chat | Free to get started; provider's [upgrade offer](https://coconote.app/upgrade) lists three-day trial then USD 119/year for unlimited materials |
 | [StudyFetch](https://www.studyfetch.com/tools) | AI study tools for documents, lecture video, quizzes, flashcards and other learning materials | Free to try; paid plans unlock more generations and longer files; exact price not established here |

@@ -61,7 +61,7 @@ The broad run executed 382 tests and reported 14 failing assertions/subtests acr
 
 ## Release evidence
 
-The current source and R7 first-party packaged bytecode were exercised with mocked inference/authentication boundaries under the development interpreter. The R7 candidate is not thereby certified as installed, fully frozen or live-provider tested. The developer reports using the app successfully on a second Windows laptop, but that does not prove every R7 path.
+Historical R7 first-party bytecode was exercised with mocked inference and authentication. R8 subsequently passed 204 focused offline and six native checks. Local R8 verification included packaged offline Phonon speech, PDF import/render, and fresh install and synthetic upgrade file integrity. Manual Laptop 2 acceptance confirmed a fresh standard-user install and an existing-user upgrade, Gemini setup, recording, Learn Notes, Revision Notes, Study Companion, PDF export and persistence. These are scoped results.
 
 ## Evidence index
 

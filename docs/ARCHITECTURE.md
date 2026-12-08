@@ -6,7 +6,7 @@ Lecture Agent is a native Windows desktop application with separate processing a
 
 ```mermaid
 flowchart TD
-    U["Tk desktop UI"] --> A["Access and entitlement"]
+    U["Tk desktop UI"] --> A["AI setup and Windows Credential Manager"]
     U --> B["Lecture backend subprocess"]
     B --> R["Brain"]
     R --> L["Local ASR"]
@@ -30,7 +30,7 @@ flowchart TD
 | Provider adapters | Model-specific request construction, validation and error classification |
 | Local library | Session metadata, transcripts, notes, imported documents, capture artifacts and separate annotation records |
 | PDF worker | Inspect imported PDFs and render bounded page bitmaps with text geometry |
-| Access service | Student sign-in and entitlement; independent from AI-provider credentials |
+| AI setup | Optional provider credential configuration for cloud tasks. The local library opens without a Lecture Agent account or provider key. |
 
 The UI consumes backend events using a reader thread and Tk polling. Metadata replacements are atomic. A local unfinished session can be discovered and retried. The frozen Windows application places user data outside the replaceable program directory.
 
@@ -48,7 +48,7 @@ PDFium handles imported PDF inspection and page rendering in a separate process.
 
 ## Stack and distribution
 
-Python 3.13 development runtime, Tk/Tcl and CustomTkinter; SoundCard and NumPy; native Phonon-2; Google/Groq/Cloudflare/Deepgram adapters; pypdfium2, ReportLab, HarfBuzz and Pillow; Windows credential APIs and a Supabase-backed access contract. PyInstaller and Inno Setup form the controlled Windows x64 build workflow. Exact dependency declarations are not a hash-locked reproducible build claim. The latest reviewed R7 candidate is unsigned and distribution acceptance remains open.
+Python 3.13 development runtime, Tk/Tcl and CustomTkinter; SoundCard and NumPy; native Phonon-2; Google/Groq/Cloudflare/Deepgram adapters; pypdfium2, ReportLab, HarfBuzz and Pillow; Windows credential APIs and independent Ed25519 registry trust. PyInstaller and Inno Setup form the controlled Windows x64 build workflow. Exact dependency declarations are not a hash-locked reproducible build claim. R8 is account-free and unsigned. Its Windows 11 x64 candidate passed manual fresh-install and upgrade acceptance.
 
 ## Audited reference points
 

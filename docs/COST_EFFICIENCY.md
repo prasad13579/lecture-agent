@@ -17,4 +17,4 @@ The design goal is to avoid a mandatory Lecture Agent subscription while reducin
 
 Current code includes a confirmed-entitlement free-only candidate filter, but normal routing does not enforce it. Note-provider resource state may be reinitialized between stages; universal quota protection is not verified. The proper claim is **cost-conscious design and intended free application access**, not unlimited, guaranteed zero-cost AI.
 
-Public access instructions and the final installer are pending. Pilot screenshots show older trial labeling. Before releasing, the access policy must be aligned with the intended free application and consumers should know which third-party routes require keys and could incur charges.
+R8 is free to use and requires no Lecture Agent account, email confirmation or trial. Older pilot screenshots may show historical trial labels. The provider accounts you connect have their own quotas, eligibility and billing settings. See the [installation and API key guide](INSTALLATION.md).
