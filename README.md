@@ -10,9 +10,9 @@
 ![Python](https://img.shields.io/badge/Built%20with-Python-3776AB)
 ![Inference](https://img.shields.io/badge/Inference-Local%20%2B%20Cloud-0d9488)
 ![Access](https://img.shields.io/badge/Access-Free%20%26%20account--free-15803d)
-![Version](https://img.shields.io/badge/Version-v0.1.4%20R8-64748b)
+![Version](https://img.shields.io/badge/Version-v0.1.4%20R9-64748b)
 
-[![Download for Windows 11 x64](https://img.shields.io/badge/Download-Windows%2011%20x64-2563eb?style=for-the-badge)](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/LectureAgent-0.1.4-R8-Windows11-x64-Setup.exe)
+[![Download for Windows 11 x64](https://img.shields.io/badge/Download-Windows%2011%20x64-2563eb?style=for-the-badge)](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/LectureAgent-0.1.4-R9-Windows11-x64-Setup.exe)
 
 [Installation and API key setup](docs/INSTALLATION.md)
 
@@ -24,13 +24,13 @@ Lecture Agent is a Windows desktop application built to help students turn lectu
 
 Unlike a single-prompt summarizer, Lecture Agent combines system audio capture, recoverable transcription, a task-aware model orchestrator named **Brain**, multiple note-generation stages and a local study environment.
 
-Lecture Agent is free to use and requires no Lecture Agent account. The Windows installer includes offline Phonon-2 transcription. AI-generated notes and study chat use your own provider credentials. Provider quotas, fees and eligibility apply separately.
+Lecture Agent is free to use and requires no Lecture Agent account. The Windows installer includes offline Phonon-2 transcription. Gemini is required for the complete notes workflow. Groq and Cloudflare are optional backups. AI features use your own provider credentials. Provider quotas, fees and eligibility apply separately.
 
 ## Product demo
 
 ![Detailed learning notes in Lecture Agent](assets/learn-notes.webp)
 
-*Actual desktop application screenshot, cropped to exclude an external slide. Screenshots were captured during an earlier pilot. Any visible trial label belongs to that build. R8 has no registration, login, or trial.*
+*Actual desktop application screenshot, cropped to exclude an external slide. Screenshots were captured during an earlier pilot. Any visible trial label belongs to that build. R9 has no registration, login, or trial.*
 
 | Learn and revise | Study in your preferred language |
 | --- | --- |
@@ -172,7 +172,9 @@ A local ASR route avoids cloud transcription requests when it succeeds. Reusable
 
 ## Availability
 
-**Platform:** Windows 11 x64. Version 0.1.4 R8 passed a fresh install under a standard Windows user and an in-place upgrade on a second laptop. The v0.1.4 download link becomes available when the release is published and the showcase is accessible to the reader.
+**Platform:** Windows 11 x64. Version 0.1.4 R9 passed automated fresh-install and upgrade tests, followed by manual acceptance on a second Windows laptop. The v0.1.4 download link becomes available when the release is published and the showcase is accessible to the reader.
+
+**Release materials:** [Third-party compliance archive](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/LectureAgent-R9-ThirdParty-Compliance-Support.zip) and [Third-party notices](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/Release-Third-Party-Notices.txt).
 
 **Unsigned installer:** Windows may report an unknown publisher, and managed devices may block installation. Verify the [release checksum](https://github.com/prasad13579/lecture-agent/releases/download/v0.1.4/SHA256.txt) and follow your device administrator?s policy.
 
