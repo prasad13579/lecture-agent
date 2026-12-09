@@ -48,7 +48,7 @@ PDFium handles imported PDF inspection and page rendering in a separate process.
 
 ## Stack and distribution
 
-Python 3.13 development runtime, Tk/Tcl and CustomTkinter; SoundCard and NumPy; native Phonon-2; Google/Groq/Cloudflare/Deepgram adapters; pypdfium2, ReportLab, HarfBuzz and Pillow; Windows credential APIs and independent Ed25519 registry trust. PyInstaller and Inno Setup form the controlled Windows x64 build workflow. Exact dependency declarations are not a hash-locked reproducible build claim. R8 is account-free and unsigned. Its Windows 11 x64 candidate passed manual fresh-install and upgrade acceptance.
+Python 3.13 development runtime, Tk/Tcl and CustomTkinter; SoundCard and NumPy; native Phonon-2; Google/Groq/Cloudflare/Deepgram adapters; pypdfium2, ReportLab, HarfBuzz and Pillow; Windows credential APIs and independent Ed25519 registry trust. PyInstaller and Inno Setup form the controlled Windows x64 build workflow. Exact dependency declarations are not a hash-locked reproducible build claim. R9 remains account-free and unsigned. R9 passed automated fresh-install and upgrade acceptance, followed by manual acceptance on Laptop 2. R8 was the preceding tested candidate. Its Windows 11 x64 candidate passed manual fresh-install and upgrade acceptance.
 
 ## Audited reference points
 
