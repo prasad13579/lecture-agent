@@ -66,3 +66,5 @@ Historical R7 first-party bytecode was exercised with mocked inference and authe
 ## Evidence index
 
 Private project records: TESTS_AND_EVIDENCE.md (historical ASR, visual and qualification records); test_pdf_continuous.py (long-document fixture, line 172); test_agent_brain.py; test_asr_rate_limits.py; test_note_checkpoint_fallback.py; December 2026 technical audit and Brain functional verification. Raw private reports and personal lecture data are not distributed.
+
+R9 subsequently passed 204 offline regression tests, 6 native tests and 34 packaging tests. Installed acceptance included offline Phonon transcription, PDF rendering, fresh installation and R8-to-R9 upgrade. Manual acceptance on Laptop 2 also passed. These are scoped results, not a universal compatibility guarantee.
