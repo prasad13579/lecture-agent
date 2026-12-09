@@ -11,7 +11,7 @@ Lecture Agent is local-first for eligible transcription and local study operatio
 | Detailed Notes / revision | Transcript sections or notes sent to text provider |
 | Ask AI / Study Companion | Relevant notes, question and eligible conversation context sent to provider |
 | Optional visuals | Selected images and contextual lecture text sent to vision provider |
-| Application access | R8 opens without a Lecture Agent account, email confirmation, trial or entitlement check |
+| Application access | R9 opens without a Lecture Agent account, email confirmation, trial or entitlement check |
 | Local library | Ordinary per-user application files, including study material and sidecar annotations |
 
 The frozen client stores provider keys in Windows Credential Manager. Model registry updates are authenticated with Ed25519 signatures; admission, availability and session pinning remain separate. Registry authentication does not authenticate the truth of inference output.
